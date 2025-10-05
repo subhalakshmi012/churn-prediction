@@ -4,9 +4,13 @@ An end-to-end machine learning application that predicts customer churn using en
 📋 Table of Contents
 
 Overview
+
 Features
-Demo
+
+Technical Features
+
 Installation
+
 Performance Metrics
 
 🎯 Overview
@@ -21,10 +25,15 @@ Data Handling: SMOTE implementation for imbalanced dataset handling
 Core Functionality
 
 ✅ Multiple ML Models: Random Forest, XGBoost, Gradient Boosting
+
 ✅ Real-time Predictions: Instant churn probability assessment
+
 ✅ Interactive Visualizations: Plotly-based charts and graphs
+
 ✅ Feature Engineering: Advanced feature creation and encoding
+
 ✅ Model Evaluation: Comprehensive metrics and confusion matrix
+
 ✅ Business Insights: Data-driven recommendations for retention
 
 Technical Features
@@ -35,15 +44,7 @@ Technical Features
 🔍 Feature Importance: Identifies key churn predictors
 📈 Performance Tracking: MAE, RMSE, and accuracy metrics
 
-🚀 Demo
-Live Demo: Customer Churn Prediction App
 
-Screenshots
-Dashboard Overview
-┌─────────────────────────────────────────────┐
-│  Total Customers  │  Churned  │  Churn Rate │
-│      1,000        │    234    │    23.4%    │
-└─────────────────────────────────────────────┘
 Model Performance
 
 Accuracy: 89%
