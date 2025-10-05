@@ -39,16 +39,22 @@ Core Functionality
 Technical Features
 
 🔄 SMOTE Balancing: Handles imbalanced datasets effectively
+
 📊 Power BI Integration: Export-ready data for business dashboards
+
 🎨 Modern UI: Clean, responsive Streamlit interface
+
 🔍 Feature Importance: Identifies key churn predictors
+
 📈 Performance Tracking: MAE, RMSE, and accuracy metrics
 
 
 Model Performance
 
 Accuracy: 89%
+
 Precision: 87%
+
 Recall: 91%
 
 🛠️ Installation
@@ -57,6 +63,15 @@ Prerequisites
 Python 3.8 or higher
 
 📊 Performance Metrics
+
 Overall Results
-MetricScoreAccuracy89%Precision87%Recall91%F1-Score89%ROC-AUC0.92
+
+Metric Score Accuracy 89%
+
+Precision 87%
+
+Recall 91%
+
+F1-Score89%
+
 
